@@ -18,3 +18,4 @@ ENV FLASK_HOST=0.0.0.0 \
 CMD ["gunicorn", "--bind", "0.0.0.0:5000", "app:app"]
 
 
+
